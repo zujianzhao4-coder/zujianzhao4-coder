@@ -1,0 +1,29 @@
+### Zujian Zhao · 赵祖健
+
+Building local-first voice tools, agent tooling, and MuJoCo robotics workflows.  
+本地优先语音工具、Agent 工具链与 MuJoCo 机器人仿真。北京交通大学在读硕士，现居北京。
+
+---
+
+#### Selected Projects · 代表项目
+
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| [**Echooooo**](https://github.com/zujianzhao4-coder/Echooooo) | Local-first voice & wearable hardware studio / 本地优先语音与随身硬件工作台 | Swift, Python, C |
+| [**Portfolio**](https://zujian-portfolio.vercel.app) | Personal site with Three.js & WASM demos / 个人主页与交互实验 | TypeScript, Rust |
+
+#### Open-Source Contributions · 开源贡献
+
+| Repository | Contribution | PR |
+| :--- | :--- | :--- |
+| [`google-deepmind/mujoco_menagerie`](https://github.com/google-deepmind/mujoco_menagerie) | Sync UR5e / UR10e link inertials with UR official dynamics spec | [#418](https://github.com/google-deepmind/mujoco_menagerie/pull/418) |
+| [`larksuite/cli`](https://github.com/larksuite/cli) | Add `fetch_card_content` opt-out param on `card.action.trigger` | [#2988](https://github.com/larksuite/cli/pull/2988) |
+| [`farion1231/cc-switch`](https://github.com/farion1231/cc-switch) | Enable Codex on-demand `tool_search` & 512 Gemini tool guard | [#10955](https://github.com/farion1231/cc-switch/pull/10955) |
+
+#### Focus Areas · 关注方向
+
+`Local-First Software` · `Agent Tooling` · `MuJoCo / Robotics Simulation` · `Swift · Python · Go · Rust`
+
+#### Links · 联系
+
+[Website](https://zujian-portfolio.vercel.app) · [Paper (DOI)](https://doi.org/10.3389/fpsyg.2025.1653984) · [Email](mailto:zujianzhao4@gmail.com)
