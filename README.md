@@ -17,6 +17,7 @@ Building local-first voice tools, agent tooling, and MuJoCo robotics workflows.
 | Repository | Contribution | PR |
 | :--- | :--- | :--- |
 | [`google-deepmind/mujoco_menagerie`](https://github.com/google-deepmind/mujoco_menagerie) | Sync UR5e / UR10e link inertials with UR official dynamics spec | [#418](https://github.com/google-deepmind/mujoco_menagerie/pull/418) |
+| [`huggingface/lerobot`](https://github.com/huggingface/lerobot) | Fix SmolVLA reduced expert layer routing and cached denoising | [#5861](https://github.com/huggingface/lerobot/pull/5861) |
 | [`trycua/cua`](https://github.com/trycua/cua) | Skip net-zero `AXDocument` key edits for macOS browsers & terminals | [#10311](https://github.com/trycua/cua/pull/10311) |
 | [`livekit/agents`](https://github.com/livekit/agents) | Preserve synchronized cut transcript on interrupted `say(audio=...)` | [#9478](https://github.com/livekit/agents/pull/9478) |
 | [`larksuite/cli`](https://github.com/larksuite/cli) | Add `fetch_card_content` opt-out param on `card.action.trigger` | [#2988](https://github.com/larksuite/cli/pull/2988) |
