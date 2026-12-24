@@ -17,8 +17,10 @@ Building local-first voice tools, agent tooling, and MuJoCo robotics workflows.
 | Repository | Contribution | PR |
 | :--- | :--- | :--- |
 | [`google-deepmind/mujoco_menagerie`](https://github.com/google-deepmind/mujoco_menagerie) | Sync UR5e / UR10e link inertials with UR official dynamics spec | [#418](https://github.com/google-deepmind/mujoco_menagerie/pull/418) |
+| [`trycua/cua`](https://github.com/trycua/cua) | Skip net-zero `AXDocument` key edits for macOS browsers & terminals | [#10311](https://github.com/trycua/cua/pull/10311) |
+| [`livekit/agents`](https://github.com/livekit/agents) | Preserve synchronized cut transcript on interrupted `say(audio=...)` | [#9478](https://github.com/livekit/agents/pull/9478) |
 | [`larksuite/cli`](https://github.com/larksuite/cli) | Add `fetch_card_content` opt-out param on `card.action.trigger` | [#2988](https://github.com/larksuite/cli/pull/2988) |
-| [`farion1231/cc-switch`](https://github.com/farion1231/cc-switch) | Enable Codex on-demand `tool_search` & 512 Gemini tool guard | [#10955](https://github.com/farion1231/cc-switch/pull/10955) |
+| [`farion1231/cc-switch`](https://github.com/farion1231/cc-switch) | Enable Codex Gemini Native on-demand `tool_search` & 512 tool guard | [#10955](https://github.com/farion1231/cc-switch/pull/10955) |
 
 #### Focus Areas · 关注方向
 
