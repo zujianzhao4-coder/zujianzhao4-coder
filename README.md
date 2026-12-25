@@ -1,7 +1,7 @@
-![Zujian Zhao — Voice Hardware, Agent Systems & Embodied Simulation](https://raw.githubusercontent.com/zujianzhao4-coder/zujianzhao4-coder/main/assets/studio-banner.png)
+![Zujian Zhao — Designing & Building AI-Native Products](https://raw.githubusercontent.com/zujianzhao4-coder/zujianzhao4-coder/main/assets/studio-banner.png?v=2)
 
-Building local-first voice hardware, agent runtime systems, and cross-embodiment MuJoCo robotics tools.  
-专注于本地优先语音硬件、Agent 运行时与跨本体机器人仿真工具。
+Exploring AI, product design, and engineering — turning ideas into real-world products and open-source tools.  
+探索 AI、产品与工程的更多可能，把新想法做成真正好用的作品。
 
 #### Projects
 
