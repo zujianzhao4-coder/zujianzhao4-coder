@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./assets/studio-banner.png" width="100%" alt="Zujian Zhao — Voice Hardware, Agent Systems & Embodied Simulation" />
-</p>
+![Zujian Zhao — Voice Hardware, Agent Systems & Embodied Simulation](https://raw.githubusercontent.com/zujianzhao4-coder/zujianzhao4-coder/main/assets/studio-banner.png)
 
 Building local-first voice hardware, agent runtime systems, and cross-embodiment MuJoCo robotics tools.  
 专注于本地优先语音硬件、Agent 运行时与跨本体机器人仿真工具。
