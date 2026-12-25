@@ -22,6 +22,10 @@ Building local-first voice tools, agent tooling, and MuJoCo robotics workflows.
 | [`livekit/agents`](https://github.com/livekit/agents) | Preserve synchronized cut transcript on interrupted `say(audio=...)` | [#9478](https://github.com/livekit/agents/pull/9478) |
 | [`larksuite/cli`](https://github.com/larksuite/cli) | Add `fetch_card_content` opt-out param on `card.action.trigger` | [#2988](https://github.com/larksuite/cli/pull/2988) |
 | [`farion1231/cc-switch`](https://github.com/farion1231/cc-switch) | Enable Codex Gemini Native on-demand `tool_search` & 512 tool guard | [#10955](https://github.com/farion1231/cc-switch/pull/10955) |
+| [`eugene1g/agent-safehouse`](https://github.com/eugene1g/agent-safehouse) | Deny Seatbelt sandbox writes to workdir `.git/hooks` by default | [#234](https://github.com/eugene1g/agent-safehouse/pull/234) |
+| [`Farama-Foundation/Gymnasium-Robotics`](https://github.com/Farama-Foundation/Gymnasium-Robotics) | Add opt-in physical unit `goal_tolerance` for `FrankaKitchen` | [#407](https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/407) |
+| [`ayuayue/PiDeck`](https://github.com/ayuayue/PiDeck) | Add locate, external editor open & copy path on modified file cards | [#794](https://github.com/ayuayue/PiDeck/pull/794) |
+| [`sea-bass/pyroboplan`](https://github.com/sea-bass/pyroboplan) | Add C2-preserving endpoint velocity & acceleration bounds in trajectory opt | [#135](https://github.com/sea-bass/pyroboplan/pull/135) |
 
 #### Focus Areas · 关注方向
 
