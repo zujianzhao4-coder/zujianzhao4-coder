@@ -16,15 +16,17 @@ Building local-first voice tools, agent tooling, and MuJoCo robotics workflows.
 
 | Repository | Contribution | PR |
 | :--- | :--- | :--- |
+| [`farion1231/cc-switch`](https://github.com/farion1231/cc-switch) | Enable Codex Gemini Native on-demand `tool_search` & 512 tool guard | [#10955](https://github.com/farion1231/cc-switch/pull/10955) · Merged |
 | [`google-deepmind/mujoco_menagerie`](https://github.com/google-deepmind/mujoco_menagerie) | Sync UR5e / UR10e link inertials with UR official dynamics spec | [#418](https://github.com/google-deepmind/mujoco_menagerie/pull/418) |
 | [`huggingface/lerobot`](https://github.com/huggingface/lerobot) | Fix SmolVLA reduced expert layer routing and cached denoising | [#5861](https://github.com/huggingface/lerobot/pull/5861) |
-| [`trycua/cua`](https://github.com/trycua/cua) | Skip net-zero `AXDocument` key edits for macOS browsers & terminals | [#10311](https://github.com/trycua/cua/pull/10311) |
 | [`livekit/agents`](https://github.com/livekit/agents) | Preserve synchronized cut transcript on interrupted `say(audio=...)` | [#9478](https://github.com/livekit/agents/pull/9478) |
+| [`trycua/cua`](https://github.com/trycua/cua) | Skip net-zero `AXDocument` key edits for macOS browsers & terminals | [#10311](https://github.com/trycua/cua/pull/10311) |
 | [`larksuite/cli`](https://github.com/larksuite/cli) | Add `fetch_card_content` opt-out param on `card.action.trigger` | [#2988](https://github.com/larksuite/cli/pull/2988) |
-| [`farion1231/cc-switch`](https://github.com/farion1231/cc-switch) | Enable Codex Gemini Native on-demand `tool_search` & 512 tool guard | [#10955](https://github.com/farion1231/cc-switch/pull/10955) · Merged |
-| [`eugene1g/agent-safehouse`](https://github.com/eugene1g/agent-safehouse) | Deny Seatbelt sandbox writes to workdir `.git/hooks` by default | [#234](https://github.com/eugene1g/agent-safehouse/pull/234) |
-| [`Farama-Foundation/Gymnasium-Robotics`](https://github.com/Farama-Foundation/Gymnasium-Robotics) | Add opt-in physical unit `goal_tolerance` for `FrankaKitchen` | [#407](https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/407) |
+| [`eugene1g/agent-safehouse`](https://github.com/eugene1g/agent-safehouse) | Seatbelt workdir `.git/hooks` write guard & Antigravity CLI (`agy`) profile | [#234](https://github.com/eugene1g/agent-safehouse/pull/234) · [#235](https://github.com/eugene1g/agent-safehouse/pull/235) |
+| [`QwenAudio/qwen-audio-agent`](https://github.com/QwenAudio/qwen-audio-agent) | Custom Mandarin / Pinyin / English voice wake-word compiler & hot-reload | [#651](https://github.com/QwenAudio/qwen-audio-agent/pull/651) |
+| [`context-labs/whip`](https://github.com/context-labs/whip) | Persist `user.ask` answers across RLM transcript, compaction & reloads | [#386](https://github.com/context-labs/whip/pull/386) |
 | [`ayuayue/PiDeck`](https://github.com/ayuayue/PiDeck) | Add locate, external editor open & copy path on modified file cards | [#794](https://github.com/ayuayue/PiDeck/pull/794) |
+| [`Farama-Foundation/Gymnasium-Robotics`](https://github.com/Farama-Foundation/Gymnasium-Robotics) | Add opt-in physical unit `goal_tolerance` for `FrankaKitchen` | [#407](https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/407) |
 | [`sea-bass/pyroboplan`](https://github.com/sea-bass/pyroboplan) | Add C2-preserving endpoint velocity & acceleration bounds in trajectory opt | [#135](https://github.com/sea-bass/pyroboplan/pull/135) |
 
 #### Focus Areas · 关注方向
