@@ -1,4 +1,4 @@
-![Zujian Zhao — Designing & Building AI-Native Products](assets/studio-banner.webp)
+![Zujian Zhao — Designing & Building AI-Native Products](https://github.com/zujianzhao4-coder/zujianzhao4-coder/releases/download/assets-v1/studio-banner.webp)
 
 Exploring AI, product design, and engineering — turning ideas into real-world products and open-source tools.  
 探索 AI、产品与工程的更多可能，把新想法做成真正好用的作品。
