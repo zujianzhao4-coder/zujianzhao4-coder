@@ -16,15 +16,14 @@ Exploring AI, product design, and engineering — turning ideas into real-world 
 | Repository | Contribution | PR |
 | :--- | :--- | :--- |
 | [`farion1231/cc-switch`](https://github.com/farion1231/cc-switch) | Codex Gemini Native `tool_search` routing & 3-turn invocation regression | [#10955](https://github.com/farion1231/cc-switch/pull/10955) · Merged, [#11008](https://github.com/farion1231/cc-switch/pull/11008) |
+| [`ayuayue/PiDeck`](https://github.com/ayuayue/PiDeck) | Modified-file open/locate actions & inactive session subtree auto-archiver | [#794](https://github.com/ayuayue/PiDeck/pull/794) · Merged, [#799](https://github.com/ayuayue/PiDeck/pull/799) · Merged |
+| [`PycKamil/skyfall`](https://github.com/PycKamil/skyfall) | Keep live-card step stage labels unclipped and circles aligned | [#139](https://github.com/PycKamil/skyfall/pull/139) · Merged |
 | [`sea-bass/pyroboplan`](https://github.com/sea-bass/pyroboplan) | Endpoint velocity & acceleration bounds in cubic trajectory optimization | [#135](https://github.com/sea-bass/pyroboplan/pull/135) · Merged |
-| [`ayuayue/PiDeck`](https://github.com/ayuayue/PiDeck) | Modified-file open/locate actions & inactive session subtree auto-archiver | [#794](https://github.com/ayuayue/PiDeck/pull/794) · Merged, [#799](https://github.com/ayuayue/PiDeck/pull/799) |
 | [`yetone/alma`](https://github.com/yetone/alma) | Add `opencode` agent support across Legion servers, desktop UI & CLI | [#201](https://github.com/yetone/alma/pull/201) |
-| [`PycKamil/skyfall`](https://github.com/PycKamil/skyfall) | Keep live-card step stage labels unclipped and circles aligned | [#139](https://github.com/PycKamil/skyfall/pull/139) |
 | [`mirabase/mirabase`](https://github.com/mirabase/mirabase) | Multipart `received` part receipts & ETag guards across TS/Python/Go SDKs & CLI | [#537](https://github.com/mirabase/mirabase/pull/537) |
 | [`google-deepmind/mujoco_menagerie`](https://github.com/google-deepmind/mujoco_menagerie) | Sync UR5e / UR10e link inertials with UR official dynamics spec | [#418](https://github.com/google-deepmind/mujoco_menagerie/pull/418) |
 | [`huggingface/lerobot`](https://github.com/huggingface/lerobot) | Fix SmolVLA reduced expert layer routing and cached denoising | [#5861](https://github.com/huggingface/lerobot/pull/5861) |
 | [`Farama-Foundation/Gymnasium-Robotics`](https://github.com/Farama-Foundation/Gymnasium-Robotics) | Opt-in physical unit `goal_tolerance` for `FrankaKitchen` | [#407](https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/407) |
-| [`open-planning/roboplan`](https://github.com/open-planning/roboplan) | Imperative C++20 / Python URDF-without-SRDF scene setup & motion planning | [#440](https://github.com/open-planning/roboplan/pull/440) |
 | [`livekit/agents`](https://github.com/livekit/agents) | Preserve synchronized cut transcript on interrupted `say(audio=...)` | [#9478](https://github.com/livekit/agents/pull/9478) |
 | [`Neywa-Labs/mlx-audio-swift`](https://github.com/Neywa-Labs/mlx-audio-swift) | Bound Qwen3-ASR long-audio decoder KV cache with 60 s default chunking | [#429](https://github.com/Neywa-Labs/mlx-audio-swift/pull/429) |
 | [`QwenAudio/qwen-audio-agent`](https://github.com/QwenAudio/qwen-audio-agent) | Custom Mandarin / Pinyin / English voice wake-word compiler & hot-reload | [#651](https://github.com/QwenAudio/qwen-audio-agent/pull/651) |
