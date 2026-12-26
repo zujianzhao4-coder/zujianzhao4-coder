@@ -15,7 +15,7 @@ Exploring AI, product design, and engineering — turning ideas into real-world 
 
 | Repository | Contribution | PR |
 | :--- | :--- | :--- |
-| [`farion1231/cc-switch`](https://github.com/farion1231/cc-switch) | Codex Gemini Native `tool_search` routing & 3-turn invocation regression | [#10955](https://github.com/farion1231/cc-switch/pull/10955) · Merged, [#11008](https://github.com/farion1231/cc-switch/pull/11008) |
+| [`farion1231/cc-switch`](https://github.com/farion1231/cc-switch) | Codex Gemini Native `tool_search` routing & 3-turn invocation regression | [#10955](https://github.com/farion1231/cc-switch/pull/10955) · Merged, [#11008](https://github.com/farion1231/cc-switch/pull/11008) · Merged |
 | [`ayuayue/PiDeck`](https://github.com/ayuayue/PiDeck) | Modified-file open/locate actions & inactive session subtree auto-archiver | [#794](https://github.com/ayuayue/PiDeck/pull/794) · Merged, [#799](https://github.com/ayuayue/PiDeck/pull/799) · Merged |
 | [`PycKamil/skyfall`](https://github.com/PycKamil/skyfall) | Keep live-card step stage labels unclipped and circles aligned | [#139](https://github.com/PycKamil/skyfall/pull/139) · Merged |
 | [`sea-bass/pyroboplan`](https://github.com/sea-bass/pyroboplan) | Endpoint velocity & acceleration bounds in cubic trajectory optimization | [#135](https://github.com/sea-bass/pyroboplan/pull/135) · Merged |
