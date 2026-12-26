@@ -15,11 +15,11 @@ Exploring AI, product design, and engineering — turning ideas into real-world 
 
 | Repository | Contribution | PR |
 | :--- | :--- | :--- |
-| [`farion1231/cc-switch`](https://github.com/farion1231/cc-switch) | Codex Gemini Native `tool_search` routing & 3-turn invocation regression | [#10955](https://github.com/farion1231/cc-switch/pull/10955) · Merged, [#11008](https://github.com/farion1231/cc-switch/pull/11008) · Merged |
+| [`farion1231/cc-switch`](https://github.com/farion1231/cc-switch) | Codex Gemini Native `tool_search` routing & 3-turn invocation regression | [#10955](https://github.com/farion1231/cc-switch/pull/10955) · Merged, [#11008](https://github.com/farion1231/cc-switch/pull/11008) · Merged, [#11032](https://github.com/farion1231/cc-switch/pull/11032) |
 | [`ayuayue/PiDeck`](https://github.com/ayuayue/PiDeck) | Modified-file open/locate actions & inactive session subtree auto-archiver | [#794](https://github.com/ayuayue/PiDeck/pull/794) · Merged, [#799](https://github.com/ayuayue/PiDeck/pull/799) · Merged |
 | [`PycKamil/skyfall`](https://github.com/PycKamil/skyfall) | Keep live-card step stage labels unclipped and circles aligned | [#139](https://github.com/PycKamil/skyfall/pull/139) · Merged |
 | [`sea-bass/pyroboplan`](https://github.com/sea-bass/pyroboplan) | Endpoint velocity & acceleration bounds in cubic trajectory optimization | [#135](https://github.com/sea-bass/pyroboplan/pull/135) · Merged |
-| [`yetone/alma`](https://github.com/yetone/alma) | Add `opencode` agent support across Legion servers, desktop UI & CLI | [#201](https://github.com/yetone/alma/pull/201) |
+| [`yetone/alma`](https://github.com/yetone/alma) | Legion `opencode` support, project sidebar crash guard & Responses SSE recovery | [#201](https://github.com/yetone/alma/pull/201), [#389](https://github.com/yetone/alma/pull/389), [#390](https://github.com/yetone/alma/pull/390) |
 | [`mirabase/mirabase`](https://github.com/mirabase/mirabase) | Multipart `received` part receipts & ETag guards across TS/Python/Go SDKs & CLI | [#537](https://github.com/mirabase/mirabase/pull/537) |
 | [`google-deepmind/mujoco_menagerie`](https://github.com/google-deepmind/mujoco_menagerie) | Sync UR5e / UR10e link inertials with UR official dynamics spec | [#418](https://github.com/google-deepmind/mujoco_menagerie/pull/418) |
 | [`huggingface/lerobot`](https://github.com/huggingface/lerobot) | Fix SmolVLA reduced expert layer routing and cached denoising | [#5861](https://github.com/huggingface/lerobot/pull/5861) |
